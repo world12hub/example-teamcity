@@ -14,5 +14,8 @@ public class Welcomer{
 	}
 	public String saySome(){
 		return "something in the way";
-	}	
+	}
+    public String sayHunterLine() {
+        return "A hunter must hunt.";
+    }	
 }
